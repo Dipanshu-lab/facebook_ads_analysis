@@ -1,0 +1,140 @@
+Facebook Ads Semantic Analytics Report
+
+Tools Used: Python (Jupyter Notebook), PostgreSQL (pgAdmin), Power BI
+
+
+1. Data Creation Using Python
+
+Key raw fields generated:
+Date
+Campaign Name['Brand Awareness', 'Lead Gen', 'App Install', 'Retargeting']
+Ad Set Name['18-24_Mobile', '25-34_Desktop', '35-44_All', '45+_Mobile']
+Spend
+Revenue
+Impressions
+Clicks
+Conversions
+
+2. Data Validation & Logical Checks (Python)
+
+   i. Clicks ≤ Impressions
+
+  ii. Conversions ≤ Clicks
+
+ iii. Spend ≥ 0
+
+  iv. Revenue ≥ 0
+
+
+3. Semantic Data Engineering (Core Contribution)
+
+KPIs Engineered:
+
+CTR (Click Through Rate)
+
+Conversion Rate
+
+CPA (Cost per Acquisition)
+
+ROAS (Return on Ad Spend)
+
+Semantic Columns Created:
+
+   Funnel Stage
+   (Awareness, Consideration, Conversion)
+
+   Performance Label
+   (High Performer, Profitable, Break Even, Loss Making)
+
+   Health Score
+   Composite metric combining CTR, Conversion Rate, and ROAS
+
+   Recommended Action
+   (Scale Budget, Monitor, Pause Campaign)
+
+
+Power BI dashboards
+
+4. Business Questions Solved
+
+  Q1. The following key business questions were answered using SQL queries on the semantic dataset:
+
+  Q2. Are Facebook ads profitable overall?
+
+  Q3. What are the total spend and total revenue?
+
+  Q4. Which campaigns have the highest ROAS?
+
+  Q5. Which campaigns consume the most ad spend?
+
+  Q6. How is ad spend distributed across funnel stages?
+
+  Q7. Which campaigns are loss-making?
+
+  Q8. How much budget is wasted on loss-making campaigns?
+
+  Q9. Which campaigns should be scaled?
+
+  Q10. Which campaigns should be paused?
+
+  Q11. Which campaigns show high efficiency but low spend (scaling opportunities)?
+
+** SQL was used only for aggregation, filtering, and ranking, while business logic remained in Python.
+
+5. Power BI Dashboard Design
+
+# Page 1: Executive Overview
+
+   KPIs Displayed:
+
+       Total Spend
+
+       Total Revenue
+
+       Overall ROAS
+
+       Wasted Budget
+
+   Visuals:
+
+      Spend vs Revenue Trend
+
+      ROAS Trend
+
+   Purpose:
+      Is Facebook Ads working as a channel?
+
+# Page 2: Campaign & Funnel Analysis
+
+  Visuals:
+
+     Campaign-wise ROAS Table
+
+     Campaign ROAS Bar Chart
+
+     Spend Distribution by Funnel Stage
+
+  Purpose:
+     Where is the money going and how is it performing?
+
+# Page 3: Optimization & Action Board
+
+ Visuals:
+
+     Scale Campaigns Table (High ROAS + High Health Score)
+
+     Pause Campaigns Table (Loss Making)
+
+     Spend vs ROAS Scatter Plot
+
+  Purpose:
+     What actions should the business take next?
+
+
+
+
+
+
+
+
+A product should never be charged more ad cost than a reasonable % of its gross profit.because doing so renders the product unprofitable, turning sales volume into net losses.
